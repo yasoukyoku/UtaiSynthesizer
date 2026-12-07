@@ -131,7 +131,7 @@ Compiled pronunciation dictionaries, one upstream per file:
 | `en.tsv` | CMUdict (Carnegie Mellon University) | BSD-2-Clause-style; CMU copyright notice retained |
 | `de.tsv` · `fr.tsv` · `es.tsv` | Montreal Forced Aligner dictionaries (German/French MFA v3.0.0, Spanish MFA v2.0.0a; McAuliffe & Sonderegger) | declared CC BY 4.0; built largely from WikiPron-scraped Wiktionary transcriptions, so treated as **CC BY-SA 4.0** with attribution to MFA and the Wiktionary contributors |
 | `it.tsv` | MFA Italian CV dictionary v2.0.0 (VoxCommunis; Ahn & Chodroff 2022, via Epitran) | CC BY 4.0 (upstream metadata; the model card says CC0) |
-| `zh_chars.tsv` · `zh_phrases.tsv` · `zh_syllables.tsv` | pinyin-data v0.15.0 / phrase-pinyin-data (mozillazg), incl. Unicode Unihan `kMandarin` | MIT; Unicode License V3 for the Unihan-derived data |
+| `zh_chars.tsv` · `zh_phrases.tsv` · `zh_syllables.tsv` | pinyin-data at commit `923b108dc5d45dee061324c011b478fb649f8b73` of master (its `pinyin.txt` header says 0.15.0; not the files of tag v0.15.0) / phrase-pinyin-data v0.19.0 (mozillazg), incl. Unicode Unihan `kMandarin` | MIT; Unicode License V3 for the Unihan-derived data |
 
 The build is reproducible from these sources (URLs, sizes and sha256 in the generator's
 `dict_sources_manifest.json`); the generator's own deliberate rewrites (merges and primary-reading
